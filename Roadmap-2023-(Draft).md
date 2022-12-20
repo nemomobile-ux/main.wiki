@@ -5,4 +5,4 @@
 * Secure support (selinux or other sandboxing)
 * Port to Qt6
 * Sync (calendar/contacts/etc) with google (and other services)
-* New UI(?)
+* [New UI](https://github.com/nemomobile-ux/main/issues/41)(?)
